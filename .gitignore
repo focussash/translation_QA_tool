@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Tool output (default --out dir and generated reports)
+qa_out/
+*.highlighted.docx
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+server	服务器
+server	伺服器
+client	客户端
+network	网络
